@@ -11,9 +11,6 @@ terraform {
 
 provider "aws" {
   region = "ap-south-1"
-
-  access_key = "DUMMYACCESSKEY1234567890"
-  secret_key = "DUMMYSECRETKEYabcdefghijklmnopqrstuvwxyz1234567890"
 }
 
 resource "aws_vpc" "main_vpc" {
